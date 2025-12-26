@@ -1,0 +1,10 @@
+jay 18 fever
+krish 17 jaundice
+jayendra 19 fever
+janam 10 fever
+ram 20 sick
+rahul 13 fever
+karan 29 fever
+prashesh 20 fever
+arjun 20 loose
+manas 24 cholera

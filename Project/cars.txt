@@ -1,0 +1,11 @@
+3580,Mahindra,XUV7OO,2500.00,Available
+2680,Hyundai,Creata,2000.00,Available
+3000,Maruti Suzuki,Swift Dezire,1200.00,Available
+9999,Toyota,Fortuner,3000.00,Rented
+2005,Maruti Suzuki,Alto 800,700.00,Rented
+1222,BMW,X7,3000.00,Rented
+1224,mahindra,breeza,1500.00,Available
+2033,Mahindra,Scorpio Classic,2000.00,Available
+2025,HONDA,Amaze,1300.00,Available
+3333,Mahindra,Bolero,900.00,Available
+4545,TATA,Harrier,1900.00,Available
